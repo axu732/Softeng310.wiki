@@ -1,6 +1,6 @@
 Welcome to the Softeng310 wiki!
 
-Students:
+Students: <br>
 [Max Chen (mche791)](https://github.com/mche791) <br>
 [Joel Kendall (jken223)](https://github.com/joelkendall) <br>
 [Maahir Nafis (mnaf02)](https://github.com/MaahirN) <br>
