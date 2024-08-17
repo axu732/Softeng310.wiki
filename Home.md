@@ -1,12 +1,12 @@
 Welcome to the Softeng310 wiki!
 
 Students:
-[Max Chen (mche791)](https://github.com/mche791)
-[Joel Kendall (jken223)](https://github.com/joelkendall)
-[Maahir Nafis (mnaf02)](https://github.com/MaahirN)
-[Quaid Sage (qsag699)](https://github.com/quaidsage)
-[Albert Sun (asun555)](https://github.com/asun555)
-[Allan Xu (axu732)](https://github.com/axu732)
+[Max Chen (mche791)](https://github.com/mche791) <br>
+[Joel Kendall (jken223)](https://github.com/joelkendall) <br>
+[Maahir Nafis (mnaf02)](https://github.com/MaahirN) <br>
+[Quaid Sage (qsag699)](https://github.com/quaidsage) <br>
+[Albert Sun (asun555)](https://github.com/asun555) <br>
+[Allan Xu (axu732)](https://github.com/axu732) <br>
 
 
 
