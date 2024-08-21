@@ -13,4 +13,4 @@ Students: <br>
 
 
 Snyk Analysis
-![image](https://github.com/user-attachments/assets/17788a43-468a-4538-98af-ecaa5e40cbb7)
+![image](https://github.com/user-attachments/assets/2ed3cd87-4467-4374-80a2-1b9eac5e5e80)
